@@ -22,7 +22,8 @@ DOMAIN-SUFFIX,bard.google.com
 # DeepSeek：api/www/platform/cdn/static 国内直连更快，仅这两个子域被本地防火墙拦截需代理
 DOMAIN,chat.deepseek.com
 DOMAIN,status.deepseek.com
-# Moonshot / Kimi
+# Moonshot / Kimi（kimi.com / moonshot.cn 国内直连更快，保持注释；国际版域名走代理）
 # DOMAIN-SUFFIX,kimi.com
 # DOMAIN-SUFFIX,moonshot.cn
-# DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,kimi.ai
