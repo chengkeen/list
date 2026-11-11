@@ -27,3 +27,6 @@ DOMAIN,status.deepseek.com
 # DOMAIN-SUFFIX,moonshot.cn
 DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,kimi.ai
+
+# 豆包 Doubao
+DOMAIN-SUFFIX,doubao.com
