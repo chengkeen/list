@@ -1,5 +1,3 @@
 # 本地网络拦截、需强制走代理的域名（路由到 🚀 节点选择）
 # 微信系域名整体走代理由 blackmatrix7 WeChat 规则集负责（见 all.ini），此处仅保留首条被拦域名作记录
 DOMAIN-SUFFIX,wx.qq.com
-# 海螺 AI 主域及子域在本地网络被 TLS 拦截
-DOMAIN-SUFFIX,hailuoai.com

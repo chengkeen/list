@@ -33,3 +33,6 @@ DOMAIN-SUFFIX,doubao.com
 
 # 智谱清言 ChatGLM（chatglm.cn 需通过代理访问）
 DOMAIN-SUFFIX,chatglm.cn
+
+# 海螺 AI（MiniMax）
+DOMAIN-SUFFIX,hailuoai.com
