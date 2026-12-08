@@ -1,3 +1,6 @@
 # 本地网络拦截、需强制走代理的域名（路由到 🚀 节点选择）
 # 微信系域名整体走代理由 blackmatrix7 WeChat 规则集负责（见 all.ini），此处仅保留首条被拦域名作记录
 DOMAIN-SUFFIX,wx.qq.com
+# 七陌在线客服 WebSocket：被本地 FortiGate 归为 Malicious Websites，直连返回 403 拦截页，握手失败
+# 仅该 FQDN 被拦，www.7moor.com 主站直连正常，故精确匹配
+DOMAIN,zxkf01-socket.7moor-fs1.com
